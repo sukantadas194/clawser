@@ -20,16 +20,52 @@
 
 ## What is Clawser?
 
-Clawser is a **mobile browser for Android that AI assistants can control** through the [Model Context Protocol (MCP)](https://modelcontextprotocol.io). You chat with your AI as usual; Clawser does the browsing on your phone: searching, reading, comparing, filling forms, all in real tabs that use your own logins.
+🚀 **Clawser is an AI-powered Android browser that AI assistants can actually control.**
 
-It is like a browser extension for AI agents, but it lives on your phone, runs 24/7 through a free cloud relay, and needs no laptop.
+What if Claude, ChatGPT or Gemini could use your phone's browser, access your existing sessions and complete real web tasks?
 
-## Why use it?
+That's what I'm building with Clawser.
 
-- **Your AI can finally act, not just talk.** It opens job boards, reads LinkedIn, compares prices and checks your accounts in a real browser.
-- **Works on the phone you already carry.** No PC, no emulator, no server to babysit.
-- **One connector for every AI.** Claude, ChatGPT and Gemini all connect to the same Clawser with OAuth sign-in.
-- **You stay in control.** Each AI gets its own access level, sensitive sites are blocked, and risky actions wait for your OK.
+Clawser connects AI assistants to a real Android browser through the [Model Context Protocol (MCP)](https://modelcontextprotocol.io), allowing them to browse, research and interact with websites using your phone. You chat with your AI as usual; Clawser handles the browsing in real tabs that use your existing sessions.
+
+It brings AI browser automation to the phone you already carry, with a Cloudflare-powered relay and no laptop or continuously running personal server required.
+
+## ⚡ AI-powered browser capabilities
+
+- **49 MCP tools** for browser control and automation.
+- Parallel browsing across multiple tabs.
+- Read pages, find content, click, type and interact with forms.
+- Screenshots, JavaScript execution, downloads and uploads.
+- Reusable browser routines and batch actions.
+- Fast reader for extracting public page content without opening a tab.
+- Background browsing with live activity monitoring and controls.
+
+## 📱 Built for everyday browsing
+
+- AMOLED-style home screen with quick-access shortcuts.
+- Tab groups and separate browsing profiles.
+- Bookmarks and browsing history.
+- Desktop/mobile site switching.
+- Tracker blocking and dark web pages.
+- Pause AI activity and review actions as they happen.
+
+## 🔐 Privacy and security
+
+- OAuth 2.1 authentication with PKCE.
+- Individual permissions for each connected AI.
+- Fingerprint-protected account vault.
+- Sensitive websites blocked by default, with fingerprint-gated access.
+- Approval required for risky actions.
+- Passwords, card details and OTPs are never entered by AI.
+- Page content is treated as untrusted to help resist prompt injection.
+
+## 🌐 Cloud-connected architecture
+
+- Cloudflare Workers and Durable Objects.
+- Deployable on Cloudflare's free plan.
+- No laptop or continuously running personal server required.
+- One MCP endpoint for compatible AI assistants.
+- The relay passes messages between the AI and phone; browsing sessions and cookies stay on the device.
 
 ## Who is it for?
 
@@ -40,21 +76,6 @@ It is like a browser extension for AI agents, but it lives on your phone, runs 2
 | **Researchers & students** | read, compare and summarise many sources in parallel |
 | **Busy people** | hand off routine browsing (bookings, checks, look-ups) to your AI |
 
-## Features
-
-**For your AI**
-- **49 MCP tools**: navigate, read page / page text, find, click, type, scroll, forms, JavaScript, screenshots, zoom, GIF recording, downloads, uploads, clipboard, bookmarks, history.
-- **Parallel tabs**: `browser_parallel` runs work in several tabs at once, with automatic pacing for rate-limited sites (LinkedIn, Instagram…).
-- **Fast reader**: `read_url` fetches public pages in reader mode without opening a tab.
-- **Works in the background**: reading, tapping and even screenshots (rendered off-screen) work while you use other apps.
-- **Batches and routines**: run many steps in one call and save repeatable routines.
-- **Leaves no mess**: tabs the AI opens close themselves after use; your own tabs are never touched.
-
-**For you**
-- **Clawser home page**: search, quick-access tiles, bookmarks and recent pages, in true-black AMOLED style.
-- **Account vault**: WhatsApp, LinkedIn, Gmail, Instagram and other sessions are unlocked only with your fingerprint.
-- **Live activity**: see what the AI is doing, pause it instantly, and review every action.
-- **Tab groups**, desktop/mobile site switch, separate login profiles, tracker blocking, dark web pages.
 
 ## How it works
 
@@ -118,7 +139,7 @@ Found a vulnerability? See [SECURITY.md](SECURITY.md).
 
 ## Tech stack
 
-Kotlin · Mozilla GeckoView · WebExtension page agent · OkHttp · Jsoup · Cloudflare Workers + Durable Objects (SQLite) · Model Context Protocol (Streamable HTTP) · OAuth 2.1
+Kotlin · Mozilla GeckoView · OkHttp · Jsoup · Cloudflare Workers · Durable Objects · OAuth 2.1 · Model Context Protocol (Streamable HTTP)
 
 ```
 cloud/     Cloudflare relay: MCP server + OAuth + phone link
@@ -134,7 +155,7 @@ android/   Android app (Kotlin, GeckoView): source being published; install from
 
 ## Author
 
-Built by **[Sukanta Das](https://www.linkedin.com/in/sukanta-das-sales)** as part of the **Sarvā** app ecosystem. Feedback and ideas are welcome in [Issues](../../issues).
+Built independently by **[Sukanta Das](https://www.linkedin.com/in/sukanta-das-sales)**. Feedback and ideas are welcome in [Issues](../../issues).
 
 <sub>Keywords: AI browser for Android, MCP browser, Model Context Protocol server, mobile browser automation, Claude connector, ChatGPT custom MCP, Gemini custom app, AI agent browser, phone automation, GeckoView browser.</sub>
 

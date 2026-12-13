@@ -18,7 +18,7 @@
 
 ---
 
-## What is Clawser?
+### What is Clawser?
 
 🚀 **Clawser is an AI-powered Android browser that AI assistants can actually control.**
 
@@ -30,7 +30,7 @@ Clawser connects AI assistants to a real Android browser through the [Model Cont
 
 It brings AI browser automation to the phone you already carry, with a Cloudflare-powered relay and no laptop or continuously running personal server required.
 
-## ⚡ AI-powered browser capabilities
+### ⚡ AI-powered browser capabilities
 
 - **49 MCP tools** for browser control and automation.
 - Parallel browsing across multiple tabs.
@@ -40,7 +40,7 @@ It brings AI browser automation to the phone you already carry, with a Cloudflar
 - Fast reader for extracting public page content without opening a tab.
 - Background browsing with live activity monitoring and controls.
 
-## 📱 Built for everyday browsing
+### 📱 Built for everyday browsing
 
 - AMOLED-style home screen with quick-access shortcuts.
 - Tab groups and separate browsing profiles.
@@ -49,7 +49,7 @@ It brings AI browser automation to the phone you already carry, with a Cloudflar
 - Tracker blocking and dark web pages.
 - Pause AI activity and review actions as they happen.
 
-## 🔐 Privacy and security
+### 🔐 Privacy and security
 
 - OAuth 2.1 authentication with PKCE.
 - Individual permissions for each connected AI.
@@ -59,7 +59,7 @@ It brings AI browser automation to the phone you already carry, with a Cloudflar
 - Passwords, card details and OTPs are never entered by AI.
 - Page content is treated as untrusted to help resist prompt injection.
 
-## 🌐 Cloud-connected architecture
+### 🌐 Cloud-connected architecture
 
 - Cloudflare Workers and Durable Objects.
 - Deployable on Cloudflare's free plan.
@@ -67,7 +67,7 @@ It brings AI browser automation to the phone you already carry, with a Cloudflar
 - One MCP endpoint for compatible AI assistants.
 - The relay passes messages between the AI and phone; browsing sessions and cookies stay on the device.
 
-## Who is it for?
+### Who is it for?
 
 | You are… | Clawser helps you… |
 |---|---|
@@ -77,7 +77,7 @@ It brings AI browser automation to the phone you already carry, with a Cloudflar
 | **Busy people** | hand off routine browsing (bookings, checks, look-ups) to your AI |
 
 
-## How it works
+### How it works
 
 ```mermaid
 flowchart LR
@@ -88,7 +88,7 @@ flowchart LR
 
 The relay only passes messages between your AI and your phone. Pages, logins and cookies stay on the phone.
 
-## Quick start
+### Quick start
 
 1. **Install the app**: download `Clawser-x.y.z.apk` from [Releases](../../releases/latest) and open it on your Android phone (allow "install unknown apps" once). Accept the safety notice.
 2. **Deploy your relay (free, 2 minutes)**: needs Node.js 22 and a free Cloudflare account.
@@ -111,7 +111,7 @@ The relay only passes messages between your AI and your phone. Pages, logins and
 
 Then just ask: *"Use Clawser to find SDR jobs in Mohali posted this week and bookmark the best five."*
 
-## Security model
+### Security model
 
 - **OAuth 2.1 sign-in** with PKCE and dynamic client registration; every new AI must be approved on the phone with your fingerprint.
 - **Per-AI permissions**: read-only or full access, plus an optional list of allowed sites per AI. Enforced on the relay and on the phone.
@@ -123,7 +123,7 @@ Then just ask: *"Use Clawser to find SDR jobs in Mohali posted this week and boo
 
 Found a vulnerability? See [SECURITY.md](SECURITY.md).
 
-## FAQ
+### FAQ
 
 **Is Clawser free?** Yes. Clawser is free, MIT-licensed, and the relay runs on Cloudflare's free plan.
 
@@ -137,7 +137,7 @@ Found a vulnerability? See [SECURITY.md](SECURITY.md).
 
 **How is it different from Claude in Chrome or other browser agents?** Those run on a desktop browser. Clawser is a full browser on your phone, works with many AI apps, and keeps running when your computer is off.
 
-## Tech stack
+### Tech stack
 
 Kotlin · Mozilla GeckoView · OkHttp · Jsoup · Cloudflare Workers · Durable Objects · OAuth 2.1 · Model Context Protocol (Streamable HTTP)
 
@@ -146,14 +146,14 @@ cloud/     Cloudflare relay: MCP server + OAuth + phone link
 android/   Android app (Kotlin, GeckoView): source being published; install from Releases
 ```
 
-## Roadmap
+### Roadmap
 
 - Hosted relay with one-tap sign-up
 - Play Store release
 - Visual task timeline and replay
 - iOS research
 
-## Author
+### Author
 
 Built independently by **[Sukanta Das](https://www.linkedin.com/in/sukanta-das-sales)**. Feedback and ideas are welcome in [Issues](../../issues).
 

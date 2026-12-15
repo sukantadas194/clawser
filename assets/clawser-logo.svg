@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Clawser</title>
+  <desc id="desc">Three vivid orange diagonal claw slashes on a black circular background.</desc>
+  <defs>
+    <linearGradient id="claw" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff3d00"/>
+      <stop offset=".48" stop-color="#ff6500"/>
+      <stop offset="1" stop-color="#ff9a00"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="256" cy="256" r="250" fill="#050505"/>
+  <g fill="url(#claw)" filter="url(#glow)">
+    <path d="M74 333 L137 235 L145 247 L183 190 L194 202 L331 77 L238 212 L260 210 L191 285 L201 300 L74 333 Z"/>
+    <path d="M135 414 L202 307 L211 320 L251 261 L263 274 L396 143 L303 278 L325 275 L254 351 L264 366 L135 414 Z"/>
+    <path d="M253 438 L314 346 L323 358 L361 302 L373 314 L459 221 L394 335 L412 332 L354 394 L364 407 L253 438 Z"/>
+  </g>
+</svg>

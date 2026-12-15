@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/a687b617-5581-4e9a-afac-9a25a3674c30" alt="Clawser: the Android browser your AI can drive. Works with Claude, ChatGPT and Gemini over MCP." width="100%">
+<img src="./assets/clawser-logo.svg" alt="Clawser logo: three orange claw marks on a black circular background." width="220">
 
 # Clawser
 
@@ -17,6 +17,12 @@
 </div>
 
 ---
+
+### Product preview
+
+The original wide-format Clawser product banner is preserved below as a feature overview.
+
+<img src="https://github.com/user-attachments/assets/a687b617-5581-4e9a-afac-9a25a3674c30" alt="Clawser Android browser product banner and app preview." width="100%">
 
 ### What is Clawser?
 

@@ -1,42 +1,43 @@
 <div align="center">
 
-<img src="./assets/clawser-logo.svg" alt="Clawser logo: three orange claw marks on a black circular background." width="220">
+<a id="top"></a>
+<img src="./assets/hero.svg" alt="Clawser: the browser your AI can drive. Real Android tabs for Claude, ChatGPT and Gemini." width="100%">
 
 # Clawser
 
 **The AI-ready Android browser.** Let Claude, ChatGPT, Gemini or any MCP-compatible AI open websites, read pages and get tasks done on your phone, with your logins protected by your fingerprint.
 
-[![Release](https://img.shields.io/github/v/release/sukantadas194/clawser?color=ff6a1a&label=download)](../../releases/latest)
-![Android 8+](https://img.shields.io/badge/Android-8.0%2B-111?logo=android)
-![MCP](https://img.shields.io/badge/MCP-server-ff6a1a)
-![Kotlin](https://img.shields.io/badge/Kotlin-GeckoView-7F52FF?logo=kotlin&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-111)
+![Android 8+](https://img.shields.io/badge/Android-8.0%2B-170d08?style=for-the-badge&logo=android&logoColor=ff8a2e)
+![MCP server](https://img.shields.io/badge/MCP-49_tools-ff6a1a?style=for-the-badge)
+![Kotlin](https://img.shields.io/badge/Kotlin-GeckoView-170d08?style=for-the-badge&logo=kotlin&logoColor=ff8a2e)
+![License: MIT](https://img.shields.io/badge/License-MIT-ff6a1a?style=for-the-badge)
 
-[Download APK](../../releases/latest) · [Quick start](#quick-start) · [Features](#features) · [Security](#security-model) · [FAQ](#faq)
+<a href="https://linktr.ee/callme.sukanta"><img src="./assets/btn-linktree.svg" alt="Linktree" width="31%"></a>
+<a href="https://www.linkedin.com/in/sukanta-das-sales"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="31%"></a>
+<a href="https://www.instagram.com/callme.sukanta/"><img src="./assets/btn-instagram.svg" alt="Instagram" width="31%"></a>
+
+[Features](#features) · [How it works](#how-it-works) · [Quick start](#quick-start) · [Security](#security-model) · [FAQ](#faq) · [Roadmap](#roadmap)
 
 </div>
 
----
+<a id="about"></a>
+## <img src="./assets/icon-about.svg" alt="" width="36" align="top"> What is Clawser?
 
-### Product preview
+<img src="./assets/about.svg" alt="You ask your AI to find SDR jobs posted this week, and Clawser opens real tabs to do it." width="100%">
 
-The original wide-format Clawser product banner is preserved below as a feature overview.
+**Clawser is an AI-powered Android browser that AI assistants can actually control.**
 
-<img src="https://github.com/user-attachments/assets/a687b617-5581-4e9a-afac-9a25a3674c30" alt="Clawser Android browser product banner and app preview." width="100%">
+It connects AI assistants to a real Android browser through the [Model Context Protocol (MCP)](https://modelcontextprotocol.io). You chat with your AI as usual, and Clawser handles the browsing in real tabs that use your existing sessions.
 
-### What is Clawser?
+It brings AI browser automation to the phone you already carry, with a Cloudflare-powered relay and no laptop or always-on personal server.
 
-🚀 **Clawser is an AI-powered Android browser that AI assistants can actually control.**
+<a id="features"></a>
+## <img src="./assets/icon-features.svg" alt="" width="36" align="top"> Features
 
-What if Claude, ChatGPT or Gemini could use your phone's browser, access your existing sessions and complete real web tasks?
+<img src="./assets/features.svg" alt="49 MCP tools, parallel tabs, real interaction, screenshots and text, routines, fast reader, background work, no laptop needed." width="100%">
 
-That's what I'm building with Clawser.
-
-Clawser connects AI assistants to a real Android browser through the [Model Context Protocol (MCP)](https://modelcontextprotocol.io), allowing them to browse, research and interact with websites using your phone. You chat with your AI as usual; Clawser handles the browsing in real tabs that use your existing sessions.
-
-It brings AI browser automation to the phone you already carry, with a Cloudflare-powered relay and no laptop or continuously running personal server required.
-
-### ⚡ AI-powered browser capabilities
+<details>
+<summary><b>AI browser capabilities</b></summary>
 
 - **49 MCP tools** for browser control and automation.
 - Parallel browsing across multiple tabs.
@@ -46,7 +47,10 @@ It brings AI browser automation to the phone you already carry, with a Cloudflar
 - Fast reader for extracting public page content without opening a tab.
 - Background browsing with live activity monitoring and controls.
 
-### 📱 Built for everyday browsing
+</details>
+
+<details>
+<summary><b>Built for everyday browsing</b></summary>
 
 - AMOLED-style home screen with quick-access shortcuts.
 - Tab groups and separate browsing profiles.
@@ -55,25 +59,21 @@ It brings AI browser automation to the phone you already carry, with a Cloudflar
 - Tracker blocking and dark web pages.
 - Pause AI activity and review actions as they happen.
 
-### 🔐 Privacy and security
+</details>
 
-- OAuth 2.1 authentication with PKCE.
-- Individual permissions for each connected AI.
-- Fingerprint-protected account vault.
-- Sensitive websites blocked by default, with fingerprint-gated access.
-- Approval required for risky actions.
-- Passwords, card details and OTPs are never entered by AI.
-- Page content is treated as untrusted to help resist prompt injection.
+<details>
+<summary><b>Cloud-connected architecture</b></summary>
 
-### 🌐 Cloud-connected architecture
-
-- Cloudflare Workers and Durable Objects.
-- Deployable on Cloudflare's free plan.
-- No laptop or continuously running personal server required.
+- Cloudflare Workers and Durable Objects, deployable on Cloudflare's free plan.
 - One MCP endpoint for compatible AI assistants.
 - The relay passes messages between the AI and phone; browsing sessions and cookies stay on the device.
 
-### Who is it for?
+</details>
+
+<a id="who-is-it-for"></a>
+## <img src="./assets/icon-audience.svg" alt="" width="36" align="top"> Who is it for?
+
+<img src="./assets/audience.svg" alt="Sales and job hunters, developers, researchers and busy people." width="100%">
 
 | You are… | Clawser helps you… |
 |---|---|
@@ -82,21 +82,24 @@ It brings AI browser automation to the phone you already carry, with a Cloudflar
 | **Researchers & students** | read, compare and summarise many sources in parallel |
 | **Busy people** | hand off routine browsing (bookings, checks, look-ups) to your AI |
 
+<a id="how-it-works"></a>
+## <img src="./assets/icon-flow.svg" alt="" width="36" align="top"> How it works
 
-### How it works
+<img src="./assets/flow.svg" alt="Your AI talks to the relay over MCP and OAuth, the relay talks to Clawser on your phone over a secure WebSocket, and Clawser opens websites in real tabs." width="100%">
 
-```mermaid
-flowchart LR
-  A["AI app<br/>Claude · ChatGPT · Gemini"] -- "MCP + OAuth" --> R["Clawser relay<br/>(Cloudflare Workers, free plan)"]
-  R -- "secure WebSocket" --> P["Clawser app<br/>on your Android phone"]
-  P -- "real browser tabs<br/>(Mozilla GeckoView)" --> W["Websites"]
-```
+Your AI reaches the relay over **MCP + OAuth**. The relay reaches your phone over a **secure WebSocket**. Clawser opens **real browser tabs** (Mozilla GeckoView).
 
-The relay only passes messages between your AI and your phone. Pages, logins and cookies stay on the phone.
+> The relay only passes messages between your AI and your phone. Pages, logins and cookies stay on the phone.
 
-### Quick start
+<a id="quick-start"></a>
+## <img src="./assets/icon-start.svg" alt="" width="36" align="top"> Quick start
 
-1. **Install the app**: download `Clawser-x.y.z.apk` from [Releases](../../releases/latest) and open it on your Android phone (allow "install unknown apps" once). Accept the safety notice.
+<img src="./assets/steps.svg" alt="Install the app, deploy your relay, pair your phone, connect your AI." width="100%">
+
+> [!NOTE]
+> The first APK release and the relay source are not published in this repository yet. Use **Watch → Custom → Releases** to be told when they land. The steps below apply from that release.
+
+1. **Install the app**: download `Clawser-x.y.z.apk` from [Releases](../../releases) and open it on your Android phone (allow "install unknown apps" once). Accept the safety notice.
 2. **Deploy your relay (free, 2 minutes)**: needs Node.js 22 and a free Cloudflare account.
    ```bash
    cd cloud
@@ -108,6 +111,11 @@ The relay only passes messages between your AI and your phone. Pages, logins and
 3. **Pair your phone**: open `https://<your-relay>.workers.dev/setup?token=<TOKEN>` on the phone and tap **Open in Clawser**.
 4. **Connect your AI**: add a custom connector / MCP server with the URL `https://<your-relay>.workers.dev/mcp` and choose **Sign in (OAuth)**. Approve it on your phone with your fingerprint and pick **Read only** or **Full access**.
 
+<a id="connect-your-ai"></a>
+## <img src="./assets/icon-connect.svg" alt="" width="36" align="top"> Connect your AI
+
+<img src="./assets/clients.svg" alt="Works with Claude, ChatGPT, Gemini, Cursor and command-line MCP clients." width="100%">
+
 | AI app | Where to add it |
 |---|---|
 | **Claude** (claude.ai, apps) | Settings → Connectors → Add custom connector |
@@ -117,7 +125,13 @@ The relay only passes messages between your AI and your phone. Pages, logins and
 
 Then just ask: *"Use Clawser to find SDR jobs in Mohali posted this week and bookmark the best five."*
 
-### Security model
+<a id="security-model"></a>
+## <img src="./assets/icon-security.svg" alt="" width="36" align="top"> Security model
+
+<img src="./assets/security.svg" alt="OAuth 2.1 with PKCE, fingerprint vault, per-AI access, no passwords typed by AI, sensitive sites blocked, approval for risky actions." width="100%">
+
+<details>
+<summary><b>Read the full security model</b></summary>
 
 - **OAuth 2.1 sign-in** with PKCE and dynamic client registration; every new AI must be approved on the phone with your fingerprint.
 - **Per-AI permissions**: read-only or full access, plus an optional list of allowed sites per AI. Enforced on the relay and on the phone.
@@ -127,41 +141,81 @@ Then just ask: *"Use Clawser to find SDR jobs in Mohali posted this week and boo
 - **Never types passwords, card numbers or OTPs.** Page content is labelled as untrusted to resist prompt injection.
 - Tokens are stored only as SHA-256 hashes; turning off a protection requires your fingerprint.
 
+</details>
+
 Found a vulnerability? See [SECURITY.md](SECURITY.md).
 
-### FAQ
+<a id="faq"></a>
+## <img src="./assets/icon-faq.svg" alt="" width="36" align="top"> FAQ
 
-**Is Clawser free?** Yes. Clawser is free, MIT-licensed, and the relay runs on Cloudflare's free plan.
+<img src="./assets/faq.svg" alt="Free under the MIT licence, Android 8 and up, works with your laptop off, logins stay on your phone." width="100%">
 
-**Does it work with ChatGPT and Gemini, or only Claude?** Any AI app that supports remote MCP servers with OAuth: Claude, ChatGPT (custom MCP servers), Gemini (custom apps), Cursor, Gemini CLI and others.
+<details>
+<summary><b>Is Clawser free?</b></summary>
 
-**Does my laptop need to stay on?** No. The relay runs in the cloud, and the app keeps a light connection in the background.
+Yes. Clawser is free, MIT-licensed, and the relay runs on Cloudflare's free plan.
+</details>
 
-**Can the AI see my passwords?** No. Logins live only in the browser on your phone; protected accounts need your fingerprint, and Clawser refuses to type passwords, cards or OTPs.
+<details>
+<summary><b>Does it work with ChatGPT and Gemini, or only Claude?</b></summary>
 
-**Is it on iOS?** Not yet. Clawser is Android-only (Android 8.0+, arm64).
+Any AI app that supports remote MCP servers with OAuth: Claude, ChatGPT (custom MCP servers), Gemini (custom apps), Cursor, Gemini CLI and others.
+</details>
 
-**How is it different from Claude in Chrome or other browser agents?** Those run on a desktop browser. Clawser is a full browser on your phone, works with many AI apps, and keeps running when your computer is off.
+<details>
+<summary><b>Does my laptop need to stay on?</b></summary>
 
-### Tech stack
+No. The relay runs in the cloud, and the app keeps a light connection in the background.
+</details>
+
+<details>
+<summary><b>Can the AI see my passwords?</b></summary>
+
+No. Logins live only in the browser on your phone; protected accounts need your fingerprint, and Clawser refuses to type passwords, cards or OTPs.
+</details>
+
+<details>
+<summary><b>Is it on iOS?</b></summary>
+
+Not yet. Clawser is Android-only (Android 8.0+, arm64).
+</details>
+
+<details>
+<summary><b>How is it different from Claude in Chrome or other browser agents?</b></summary>
+
+Those run on a desktop browser. Clawser is a full browser on your phone, works with many AI apps, and keeps running when your computer is off.
+</details>
+
+<a id="tech-stack"></a>
+## <img src="./assets/icon-stack.svg" alt="" width="36" align="top"> Tech stack
+
+<img src="./assets/stack.svg" alt="Kotlin, Mozilla GeckoView, Cloudflare Workers, Durable Objects, OAuth 2.1 and MCP." width="100%">
 
 Kotlin · Mozilla GeckoView · OkHttp · Jsoup · Cloudflare Workers · Durable Objects · OAuth 2.1 · Model Context Protocol (Streamable HTTP)
 
-```
-cloud/     Cloudflare relay: MCP server + OAuth + phone link
-android/   Android app (Kotlin, GeckoView): source being published; install from Releases
-```
+<a id="roadmap"></a>
+## <img src="./assets/icon-roadmap.svg" alt="" width="36" align="top"> Roadmap
 
-### Roadmap
+<img src="./assets/roadmap.svg" alt="Hosted relay with one-tap sign-up, Play Store release, visual task timeline and replay, iOS research." width="100%">
 
-- Hosted relay with one-tap sign-up
-- Play Store release
-- Visual task timeline and replay
-- iOS research
+<a id="author"></a>
+## <img src="./assets/icon-author.svg" alt="" width="36" align="top"> Author
 
-### Author
+<a href="https://linktr.ee/callme.sukanta"><img src="./assets/author.svg" alt="Sukanta Das. I sell tech and build AI products. Maker of Clawser and ScriptBook." width="100%"></a>
 
-Built independently by **[Sukanta Das](https://www.linkedin.com/in/sukanta-das-sales)**. Feedback and ideas are welcome in [Issues](../../issues).
+<div align="center">
+
+<a href="https://linktr.ee/callme.sukanta"><img src="./assets/btn-linktree.svg" alt="Linktree" width="31%"></a>
+<a href="https://www.linkedin.com/in/sukanta-das-sales"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="31%"></a>
+<a href="https://www.instagram.com/callme.sukanta/"><img src="./assets/btn-instagram.svg" alt="Instagram" width="31%"></a>
+
+Built independently by **Sukanta Das**. Feedback and ideas are welcome in [Issues](../../issues).
+
+If Clawser looks useful, a star helps others find it.
+
+[Back to top](#top)
+
+</div>
 
 <sub>Keywords: AI browser for Android, MCP browser, Model Context Protocol server, mobile browser automation, Claude connector, ChatGPT custom MCP, Gemini custom app, AI agent browser, phone automation, GeckoView browser.</sub>
 

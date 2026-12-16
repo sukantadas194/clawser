@@ -1,7 +1,7 @@
 <div align="center">
 
 <a id="top"></a>
-<img src="./assets/hero.svg" alt="Clawser: the browser your AI can drive. Real Android tabs for Claude, ChatGPT and Gemini." width="100%">
+<img src="./assets/clawser-logo.svg" alt="Clawser logo: three glowing orange claw marks" width="150">
 
 # Clawser
 
@@ -17,6 +17,8 @@
 <a href="https://www.instagram.com/callme.sukanta/"><img src="./assets/btn-instagram.svg" alt="Instagram" width="31%"></a>
 
 [Features](#features) · [How it works](#how-it-works) · [Quick start](#quick-start) · [Security](#security-model) · [FAQ](#faq) · [Roadmap](#roadmap)
+
+<img src="./assets/hero.svg" alt="Clawser: the browser your AI can drive. Real Android tabs for Claude, ChatGPT and Gemini." width="100%">
 
 </div>
 
@@ -201,7 +203,7 @@ Kotlin · Mozilla GeckoView · OkHttp · Jsoup · Cloudflare Workers · Durable 
 <a id="author"></a>
 ## <img src="./assets/icon-author.svg" alt="" width="36" align="absmiddle"> Author
 
-<a href="https://linktr.ee/callme.sukanta"><img src="./assets/author.svg" alt="Sukanta Das. I sell tech and build AI products. Maker of Clawser and ScriptBook." width="100%"></a>
+<a href="https://linktr.ee/callme.sukanta"><img src="./assets/author.svg" alt="Sukanta Das: artist, IT sales professional and independent creator." width="100%"></a>
 
 <div align="center">
 
@@ -209,7 +211,9 @@ Kotlin · Mozilla GeckoView · OkHttp · Jsoup · Cloudflare Workers · Durable 
 <a href="https://www.linkedin.com/in/sukanta-das-sales"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="31%"></a>
 <a href="https://www.instagram.com/callme.sukanta/"><img src="./assets/btn-instagram.svg" alt="Instagram" width="31%"></a>
 
-Built independently by **Sukanta Das**. Feedback and ideas are welcome in [Issues](../../issues).
+I'm an artist, an IT sales professional and a passionately curious, research-driven creator who loves building new things and solving problems creatively. I build Clawser independently, and it's free to use.
+
+Feedback and ideas are welcome in [Issues](../../issues).
 
 If Clawser looks useful, a star helps others find it.
 

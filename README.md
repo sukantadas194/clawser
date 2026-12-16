@@ -21,7 +21,7 @@
 </div>
 
 <a id="about"></a>
-## <img src="./assets/icon-about.svg" alt="" width="36" align="top"> What is Clawser?
+## <img src="./assets/icon-about.svg" alt="" width="36" align="absmiddle"> What is Clawser?
 
 <img src="./assets/about.svg" alt="You ask your AI to find SDR jobs posted this week, and Clawser opens real tabs to do it." width="100%">
 
@@ -32,7 +32,7 @@ It connects AI assistants to a real Android browser through the [Model Context P
 It brings AI browser automation to the phone you already carry, with a Cloudflare-powered relay and no laptop or always-on personal server.
 
 <a id="features"></a>
-## <img src="./assets/icon-features.svg" alt="" width="36" align="top"> Features
+## <img src="./assets/icon-features.svg" alt="" width="36" align="absmiddle"> Features
 
 <img src="./assets/features.svg" alt="49 MCP tools, parallel tabs, real interaction, screenshots and text, routines, fast reader, background work, no laptop needed." width="100%">
 
@@ -71,7 +71,7 @@ It brings AI browser automation to the phone you already carry, with a Cloudflar
 </details>
 
 <a id="who-is-it-for"></a>
-## <img src="./assets/icon-audience.svg" alt="" width="36" align="top"> Who is it for?
+## <img src="./assets/icon-audience.svg" alt="" width="36" align="absmiddle"> Who is it for?
 
 <img src="./assets/audience.svg" alt="Sales and job hunters, developers, researchers and busy people." width="100%">
 
@@ -83,7 +83,7 @@ It brings AI browser automation to the phone you already carry, with a Cloudflar
 | **Busy people** | hand off routine browsing (bookings, checks, look-ups) to your AI |
 
 <a id="how-it-works"></a>
-## <img src="./assets/icon-flow.svg" alt="" width="36" align="top"> How it works
+## <img src="./assets/icon-flow.svg" alt="" width="36" align="absmiddle"> How it works
 
 <img src="./assets/flow.svg" alt="Your AI talks to the relay over MCP and OAuth, the relay talks to Clawser on your phone over a secure WebSocket, and Clawser opens websites in real tabs." width="100%">
 
@@ -92,7 +92,7 @@ Your AI reaches the relay over **MCP + OAuth**. The relay reaches your phone ove
 > The relay only passes messages between your AI and your phone. Pages, logins and cookies stay on the phone.
 
 <a id="quick-start"></a>
-## <img src="./assets/icon-start.svg" alt="" width="36" align="top"> Quick start
+## <img src="./assets/icon-start.svg" alt="" width="36" align="absmiddle"> Quick start
 
 <img src="./assets/steps.svg" alt="Install the app, deploy your relay, pair your phone, connect your AI." width="100%">
 
@@ -112,7 +112,7 @@ Your AI reaches the relay over **MCP + OAuth**. The relay reaches your phone ove
 4. **Connect your AI**: add a custom connector / MCP server with the URL `https://<your-relay>.workers.dev/mcp` and choose **Sign in (OAuth)**. Approve it on your phone with your fingerprint and pick **Read only** or **Full access**.
 
 <a id="connect-your-ai"></a>
-## <img src="./assets/icon-connect.svg" alt="" width="36" align="top"> Connect your AI
+## <img src="./assets/icon-connect.svg" alt="" width="36" align="absmiddle"> Connect your AI
 
 <img src="./assets/clients.svg" alt="Works with Claude, ChatGPT, Gemini, Cursor and command-line MCP clients." width="100%">
 
@@ -126,7 +126,7 @@ Your AI reaches the relay over **MCP + OAuth**. The relay reaches your phone ove
 Then just ask: *"Use Clawser to find SDR jobs in Mohali posted this week and bookmark the best five."*
 
 <a id="security-model"></a>
-## <img src="./assets/icon-security.svg" alt="" width="36" align="top"> Security model
+## <img src="./assets/icon-security.svg" alt="" width="36" align="absmiddle"> Security model
 
 <img src="./assets/security.svg" alt="OAuth 2.1 with PKCE, fingerprint vault, per-AI access, no passwords typed by AI, sensitive sites blocked, approval for risky actions." width="100%">
 
@@ -146,7 +146,7 @@ Then just ask: *"Use Clawser to find SDR jobs in Mohali posted this week and boo
 Found a vulnerability? See [SECURITY.md](SECURITY.md).
 
 <a id="faq"></a>
-## <img src="./assets/icon-faq.svg" alt="" width="36" align="top"> FAQ
+## <img src="./assets/icon-faq.svg" alt="" width="36" align="absmiddle"> FAQ
 
 <img src="./assets/faq.svg" alt="Free under the MIT licence, Android 8 and up, works with your laptop off, logins stay on your phone." width="100%">
 
@@ -187,19 +187,19 @@ Those run on a desktop browser. Clawser is a full browser on your phone, works w
 </details>
 
 <a id="tech-stack"></a>
-## <img src="./assets/icon-stack.svg" alt="" width="36" align="top"> Tech stack
+## <img src="./assets/icon-stack.svg" alt="" width="36" align="absmiddle"> Tech stack
 
 <img src="./assets/stack.svg" alt="Kotlin, Mozilla GeckoView, Cloudflare Workers, Durable Objects, OAuth 2.1 and MCP." width="100%">
 
 Kotlin · Mozilla GeckoView · OkHttp · Jsoup · Cloudflare Workers · Durable Objects · OAuth 2.1 · Model Context Protocol (Streamable HTTP)
 
 <a id="roadmap"></a>
-## <img src="./assets/icon-roadmap.svg" alt="" width="36" align="top"> Roadmap
+## <img src="./assets/icon-roadmap.svg" alt="" width="36" align="absmiddle"> Roadmap
 
 <img src="./assets/roadmap.svg" alt="Hosted relay with one-tap sign-up, Play Store release, visual task timeline and replay, iOS research." width="100%">
 
 <a id="author"></a>
-## <img src="./assets/icon-author.svg" alt="" width="36" align="top"> Author
+## <img src="./assets/icon-author.svg" alt="" width="36" align="absmiddle"> Author
 
 <a href="https://linktr.ee/callme.sukanta"><img src="./assets/author.svg" alt="Sukanta Das. I sell tech and build AI products. Maker of Clawser and ScriptBook." width="100%"></a>
 

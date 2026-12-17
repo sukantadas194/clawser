@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clawser: the Android browser your AI can drive (MCP browser for Android)</title>
+<meta name="description" content="Clawser is a free Android browser that Claude, ChatGPT, Gemini and Grok can control over MCP. Multi-AI chat with no API keys, parallel tabs, and logins locked behind your fingerprint.">
+<link rel="canonical" href="https://sukantadas194.github.io/clawser/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Clawser: the Android browser your AI can drive">
+<meta property="og:description" content="Free MCP browser for Android. Let Claude, ChatGPT, Gemini and Grok browse and get tasks done on your phone.">
+<meta property="og:url" content="https://sukantadas194.github.io/clawser/">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/sukantadas194/clawser">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Clawser","alternateName":"Clawser for Android","description":"Free Android browser that AI assistants (Claude, ChatGPT, Gemini, Grok and any MCP client) control over the Model Context Protocol. Includes multi-AI chat with no API keys.","applicationCategory":"BrowserApplication","applicationSubCategory":"AI agent browser, MCP server","operatingSystem":"Android 8.0+","softwareVersion":"2.9.1","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"license":"https://opensource.org/licenses/MIT","url":"https://sukantadas194.github.io/clawser/","downloadUrl":"https://github.com/sukantadas194/clawser/releases","codeRepository":"https://github.com/sukantadas194/clawser","sameAs":["https://github.com/sukantadas194/clawser"],"author":{"@type":"Person","name":"Sukanta Das","url":"https://www.linkedin.com/in/sukanta-das-sales"},"featureList":["Remote MCP server with 50 browser tools","Multi-AI chat: ChatGPT, Gemini, Claude, Grok, Perplexity, DeepSeek, Copilot","Chat, Discuss, Debate and Team modes","No API keys: uses your signed-in AI websites","Parallel tabs","OAuth 2.1 sign-in with per-AI permissions","Fingerprint-locked vault for logins","Approval for risky actions"]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is Clawser?","acceptedAnswer":{"@type":"Answer","text":"Clawser is a free Android browser that AI assistants can control over the Model Context Protocol (MCP). Claude, ChatGPT, Gemini, Grok or any MCP client can open sites, read pages and get tasks done on your phone, using your own logins."}},
+{"@type":"Question","name":"Is Clawser free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Clawser is free and MIT-licensed, and its relay runs on Cloudflare's free plan."}},
+{"@type":"Question","name":"Do I need API keys for Clawser's AI Chat?","acceptedAnswer":{"@type":"Answer","text":"No. AI Chat sends your message to ChatGPT, Gemini, Claude, Grok and others through their websites, using the accounts you are already signed in to on your phone."}},
+{"@type":"Question","name":"Can the AI see my passwords?","acceptedAnswer":{"@type":"Answer","text":"No. Logins stay in the browser on your phone, protected accounts need your fingerprint, and Clawser never types passwords, card numbers or OTPs."}},
+{"@type":"Question","name":"Is Clawser the same as BrowserClaw, OpenClaw or ClawDroid?","acceptedAnswer":{"@type":"Answer","text":"No. Clawser is an independent Android browser by Sukanta Das and is not related to those projects."}},
+{"@type":"Question","name":"Which phones does Clawser support?","acceptedAnswer":{"@type":"Answer","text":"Android 8.0 and newer (arm64). There is no iOS version yet."}}]}
+</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#000;color:#f4f4f5;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:#fb923c}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header{padding:28px 0;display:flex;align-items:center;gap:12px}
+header b{font-size:22px}
+.hero{padding:56px 0 40px;background:radial-gradient(ellipse 60% 70% at 80% 30%,rgba(234,88,12,.28),transparent 70%)}
+.kicker{color:#fdba74;font-weight:600}
+h1{font-size:clamp(36px,6vw,64px);line-height:1.04;letter-spacing:-1.5px;margin:10px 0 18px}
+h1 em{font-style:normal;color:#fb923c}
+.lead{font-size:20px;color:#d4d4d8;max-width:720px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn.p{background:#f97316;color:#0a0a0a}.btn.g{border:2px solid #52525b;color:#f4f4f5}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips span{border:1px solid #2e2e33;background:#111113;border-radius:999px;padding:6px 13px;font-size:15px}
+section{padding:44px 0;border-top:1px solid #1c1c20}
+h2{font-size:30px;letter-spacing:-.5px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#0e0e10;border:1px solid #27272a;border-radius:18px;padding:20px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p,li{color:#c4c4cc}
+ol,ul{padding-left:22px}
+details{border:1px solid #27272a;border-radius:14px;padding:14px 18px;margin-bottom:10px;background:#0b0b0d}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px;color:#c4c4cc}
+footer{padding:36px 0;color:#a1a1aa;font-size:15px;border-top:1px solid #1c1c20}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><img src="https://raw.githubusercontent.com/sukantadas194/clawser/main/assets/clawser-logo.svg" width="40" height="40" alt="Clawser logo"><b>Clawser</b></header>
+</div>
+<main>
+<div class="hero"><div class="wrap">
+<p class="kicker">AI-powered Android browser · v2.9.1 · Free</p>
+<h1>The Android browser<br><em>your AI can drive.</em></h1>
+<p class="lead">Clawser lets Claude, ChatGPT, Gemini and Grok open sites, read pages and get tasks done on your phone over MCP, with your logins locked behind your fingerprint. Plus one chat for all your AIs, with no API keys.</p>
+<div class="cta"><a class="btn p" href="https://github.com/sukantadas194/clawser/releases">Download for Android</a><a class="btn g" href="https://github.com/sukantadas194/clawser">View on GitHub</a></div>
+<div class="chips"><span>MCP server</span><span>Claude</span><span>ChatGPT</span><span>Gemini</span><span>Grok</span><span>OAuth + fingerprint</span></div>
+</div></div>
+<section><div class="wrap">
+<h2>What is Clawser?</h2>
+<p class="lead">Clawser is a free Android browser that AI assistants can control through the Model Context Protocol (MCP). You chat with your AI as usual, and Clawser does the browsing in real tabs on your phone, using your existing sessions. No laptop or always-on server is needed: a free Cloudflare relay connects your AI to your phone.</p>
+</div></section>
+<section><div class="wrap">
+<h2>New in 2.9</h2>
+<div class="grid">
+<div class="card"><h3>Multi-AI chat, no API keys</h3><p>ChatGPT, Gemini, Claude, Grok, Perplexity, DeepSeek and Copilot in one chat, through the websites you're signed in to.</p></div>
+<div class="card"><h3>Four modes</h3><p>Chat, Discuss, Debate (two argue, a third judges) and Team (a lead splits the work).</p></div>
+<div class="card"><h3>Answers as written</h3><p>Tables, code with Copy, lists, links and images keep their original formatting.</p></div>
+<div class="card"><h3>20× faster actions</h3><p>Batches run on the phone in one round trip (about 20 ms per step); 8 sites load in parallel.</p></div>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2>Features</h2>
+<div class="grid">
+<div class="card"><h3>AI-driven browsing</h3><p>50 MCP tools: read pages, find, click, type, fill forms, screenshots, downloads and uploads.</p></div>
+<div class="card"><h3>Parallel tabs</h3><p>Your AI researches many sites at once in background tabs and tab groups.</p></div>
+<div class="card"><h3>Private &amp; secure</h3><p>OAuth 2.1 sign-in, per-AI permissions, fingerprint vault, sensitive sites blocked, approval for risky actions.</p></div>
+<div class="card"><h3>A real browser</h3><p>Mozilla GeckoView engine, tracker blocking, dark pages, bookmarks, history and an AMOLED home screen.</p></div>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2>How to start</h2>
+<ol>
+<li>Install the Clawser APK from <a href="https://github.com/sukantadas194/clawser/releases">GitHub Releases</a> (Android 8.0+).</li>
+<li>Deploy your free relay on Cloudflare and pair your phone.</li>
+<li>Add the relay's <code>/mcp</code> URL as a custom connector in Claude, ChatGPT, Gemini or any MCP client, and approve it with your fingerprint.</li>
+<li>Ask: “Use Clawser to find SDR jobs in Mohali posted this week and bookmark the best five.”</li>
+</ol>
+</div></section>
+<section><div class="wrap">
+<h2>FAQ</h2>
+<details><summary>Is Clawser free?</summary><p>Yes. Clawser is free and MIT-licensed, and the relay runs on Cloudflare's free plan.</p></details>
+<details><summary>Which AI apps work with Clawser?</summary><p>Any AI app that supports remote MCP servers with OAuth: Claude, ChatGPT (custom MCP servers), Gemini, Cursor, Gemini CLI and others.</p></details>
+<details><summary>Do I need API keys for AI Chat?</summary><p>No. AI Chat uses the AI websites you're already signed in to on your phone.</p></details>
+<details><summary>Can the AI see my passwords?</summary><p>No. Logins stay on your phone, protected accounts need your fingerprint, and Clawser never types passwords, card numbers or OTPs.</p></details>
+<details><summary>Is Clawser the same as BrowserClaw, OpenClaw or ClawDroid?</summary><p>No. Clawser is an independent Android browser by Sukanta Das and is not related to those projects.</p></details>
+<details><summary>Is there an iOS version?</summary><p>Not yet. Clawser supports Android 8.0 and newer.</p></details>
+</div></section>
+</main>
+<footer><div class="wrap">Clawser by <a href="https://www.linkedin.com/in/sukanta-das-sales">Sukanta Das</a> · <a href="https://github.com/sukantadas194/clawser">GitHub</a> · MIT License · Uses Mozilla GeckoView (MPL-2.0). Claude, ChatGPT, Gemini and Grok are trademarks of their owners; Clawser is independent.</div></footer>
+</body>
+</html>

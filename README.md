@@ -5,10 +5,10 @@
 
 # Clawser
 
-**The AI-ready Android browser.** Let Claude, ChatGPT, Gemini or any MCP-compatible AI open websites, read pages and get tasks done on your phone, with your logins protected by your fingerprint.
+**The AI-ready Android browser.** Let Claude, ChatGPT, Gemini, Grok or any MCP-compatible AI open websites, read pages and get tasks done on your phone, with your logins protected by your fingerprint.
 
 ![Android 8+](https://img.shields.io/badge/Android-8.0%2B-170d08?style=for-the-badge&logo=android&logoColor=ff8a2e)
-![MCP server](https://img.shields.io/badge/MCP-49_tools-ff6a1a?style=for-the-badge)
+![MCP server](https://img.shields.io/badge/MCP-50_tools-ff6a1a?style=for-the-badge)
 ![Kotlin](https://img.shields.io/badge/Kotlin-GeckoView-170d08?style=for-the-badge&logo=kotlin&logoColor=ff8a2e)
 ![License: MIT](https://img.shields.io/badge/License-MIT-ff6a1a?style=for-the-badge)
 
@@ -32,6 +32,17 @@
 It connects AI assistants to a real Android browser through the [Model Context Protocol (MCP)](https://modelcontextprotocol.io). You chat with your AI as usual, and Clawser handles the browsing in real tabs that use your existing sessions.
 
 It brings AI browser automation to the phone you already carry, with a Cloudflare-powered relay and no laptop or always-on personal server.
+
+<a id="new"></a>
+## What's new in 2.9
+
+- **AI Chat with no API keys.** Talk to ChatGPT, Gemini, Claude, Grok, Perplexity, DeepSeek and Copilot in one chat, using the AI websites you're already signed in to on your phone.
+- **Four modes:** Chat (one AI), Discuss (everyone answers, then they discuss), Debate (two argue, a third judges) and Team (a lead splits the work and merges the answer).
+- **Answers keep their original formatting:** headings, tables, code blocks with Copy, lists, links and images.
+- **Attach photos and documents** (up to 20 MB each).
+- **20× faster AI actions:** a batch of steps now runs on the phone in one round trip (433 ms → about 20 ms per step), and 8 heavy sites load in parallel without a crash on a 4 GB phone.
+
+Full notes: [v2.9.1 release](../../releases/tag/v2.9.1).
 
 <a id="features"></a>
 ## <img src="./assets/icon-features.svg" alt="" width="36" align="absmiddle"> Features
@@ -99,7 +110,7 @@ Your AI reaches the relay over **MCP + OAuth**. The relay reaches your phone ove
 <img src="./assets/steps.svg" alt="Install the app, deploy your relay, pair your phone, connect your AI." width="100%">
 
 > [!NOTE]
-> The first APK release and the relay source are not published in this repository yet. Use **Watch → Custom → Releases** to be told when they land. The steps below apply from that release.
+> **Clawser 2.9.1 is out.** See the [release notes](../../releases/tag/v2.9.1). The APK and the relay source are being added to this repository; use **Watch → Custom → Releases** to be told when they land.
 
 1. **Install the app**: download `Clawser-x.y.z.apk` from [Releases](../../releases) and open it on your Android phone (allow "install unknown apps" once). Accept the safety notice.
 2. **Deploy your relay (free, 2 minutes)**: needs Node.js 22 and a free Cloudflare account.
@@ -183,6 +194,18 @@ Not yet. Clawser is Android-only (Android 8.0+, arm64).
 </details>
 
 <details>
+<summary><b>Can I chat with several AIs at once?</b></summary>
+
+Yes. Clawser's AI Chat sends your message to ChatGPT, Gemini, Claude, Grok and others through their websites, using your own signed-in accounts, so no API keys are needed. Choose Chat, Discuss, Debate or Team mode.
+</details>
+
+<details>
+<summary><b>Is Clawser the same as BrowserClaw, OpenClaw or ClawDroid?</b></summary>
+
+No. Clawser is an independent Android browser by Sukanta Das. It is not related to those projects.
+</details>
+
+<details>
 <summary><b>How is it different from Claude in Chrome or other browser agents?</b></summary>
 
 Those run on a desktop browser. Clawser is a full browser on your phone, works with many AI apps, and keeps running when your computer is off.
@@ -221,6 +244,6 @@ If Clawser looks useful, a star helps others find it.
 
 </div>
 
-<sub>Keywords: AI browser for Android, MCP browser, Model Context Protocol server, mobile browser automation, Claude connector, ChatGPT custom MCP, Gemini custom app, AI agent browser, phone automation, GeckoView browser.</sub>
+<sub>Keywords: AI browser for Android, MCP browser for Android, AI agent browser for Android, multi-AI chat, ChatGPT Gemini Claude Grok in one chat, no API key AI chat, MCP browser, Model Context Protocol server, mobile browser automation, Claude connector, ChatGPT custom MCP, Gemini custom app, AI agent browser, phone automation, GeckoView browser.</sub>
 
 <sub>Clawser uses Mozilla GeckoView (MPL-2.0). Claude, ChatGPT and Gemini are trademarks of their respective owners; Clawser is an independent project, not affiliated with them.</sub>

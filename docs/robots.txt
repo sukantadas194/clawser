@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sukantadas194.github.io/clawser/sitemap.xml

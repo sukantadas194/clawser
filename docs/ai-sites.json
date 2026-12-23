@@ -1,0 +1,44 @@
+{
+ "chatgpt": {
+  "input": "#prompt-textarea, .ProseMirror[contenteditable='true'], textarea[data-id]",
+  "send": "button[data-testid='send-button'], button#composer-submit-button, button[aria-label='Send']",
+  "reply": "[data-markdown-text-style='assistant-message'], [data-message-author-role='assistant']",
+  "busy": "button[data-testid='stop-button'], button[aria-label*='Stop']"
+ },
+ "claude": {
+  "input": "div[contenteditable='true'].ProseMirror, [data-testid='chat-input'] [contenteditable='true'], fieldset div[contenteditable='true']",
+  "send": "button[aria-label='Send message'], button[aria-label*='Send']",
+  "reply": ".font-claude-response, [data-testid='assistant-message'], div[data-is-streaming]",
+  "busy": "[data-is-streaming='true'], button[aria-label*='Stop']"
+ },
+ "gemini": {
+  "input": "rich-textarea .ql-editor, div.ql-editor[contenteditable='true'], div[contenteditable='true'][role='textbox']",
+  "send": "button[aria-label='Send message'], button.send-button, button[aria-label*='Send']",
+  "reply": "model-response message-content, message-content.model-response-text, model-response",
+  "busy": "button[aria-label*='Stop'], .stop-icon"
+ },
+ "perplexity": {
+  "input": "textarea, div[contenteditable='true']",
+  "send": "button[aria-label*='Submit'], button[aria-label*='Send']",
+  "reply": "div.prose, [id^='markdown-content']",
+  "busy": "button[aria-label*='Stop']"
+ },
+ "grok": {
+  "input": "textarea, div[contenteditable='true']",
+  "send": "button[type='submit'], button[aria-label*='Submit']",
+  "reply": "[data-testid='assistant-message'] [data-response-markdown='true'], [data-response-markdown='true'], div.message-bubble, .response-content-markdown",
+  "busy": "button[aria-label*='Stop']"
+ },
+ "deepseek": {
+  "input": "textarea",
+  "send": "div[role='button'].ds-button--primary:not(.ds-button--disabled), div[role='button'][aria-disabled='false'], button[type='submit']",
+  "reply": ".ds-markdown",
+  "busy": "div[role='button'] svg rect"
+ },
+ "copilot": {
+  "input": "textarea, div[contenteditable='true']",
+  "send": "button[aria-label*='Submit'], button[aria-label*='Send']",
+  "reply": "[data-content='ai-message'], div[class*='ai-message']",
+  "busy": "button[aria-label*='Stop']"
+ }
+}

@@ -9,7 +9,7 @@
 - [Author: Sukanta Das](https://www.linkedin.com/in/sukanta-das-sales)
 
 ## Key facts
-- Remote MCP server (OAuth 2.1) with 50 browser tools: read pages, find, click, type, screenshots, parallel tabs, downloads, uploads.
+- Remote MCP server (OAuth 2.1) with 52 browser tools: read pages, find, click, type, screenshots, parallel tabs, downloads, uploads.
 - Multi-AI chat with no API keys: ChatGPT, Gemini, Claude, Grok, Perplexity, DeepSeek, Copilot, via the user's signed-in websites. Modes: Chat, Discuss, Debate, Team.
 - Security: fingerprint vault, per-AI permissions, sensitive sites blocked by default, approval for risky actions, never types passwords, cards or OTPs.
-- Runs on Android 8.0+; relay on Cloudflare Workers free plan; engine Mozilla GeckoView. Current version 2.9.1.
+- Runs on Android 8.0+; relay on Cloudflare Workers free plan; engine Mozilla GeckoView. Current version 3.1.0.

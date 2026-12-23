@@ -21,8 +21,13 @@
 body{background:#000;color:#f4f4f5;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:#fb923c}
 .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-header{padding:24px 0;display:flex;align-items:center;gap:12px}
-header a{display:flex;align-items:center;gap:12px;color:#f4f4f5;text-decoration:none}
+header{padding:16px 0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px}
+.brand{display:flex;align-items:center;gap:12px}
+nav{display:flex;flex-wrap:wrap;gap:0 12px}
+nav a{display:inline-flex;align-items:center;min-height:44px;color:#d4d4d8;text-decoration:none;font-size:14px;font-weight:600}
+nav a:hover,nav a[aria-current]{color:#fb923c}
+@media(min-width:760px){nav{gap:0 26px}nav a{font-size:15px}}
+a.brand{color:#f4f4f5;text-decoration:none}
 header b{font-size:22px}
 .hero{padding:40px 0 48px;background:radial-gradient(ellipse 55% 70% at 20% 30%,rgba(234,88,12,.26),transparent 70%)}
 .me{display:grid;gap:32px;align-items:center}
@@ -64,11 +69,13 @@ tr:last-child td{border-bottom:0}
 .btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none}
 .btn.p{background:#f97316;color:#0a0a0a}.btn.g{border:2px solid #52525b;color:#f4f4f5}
 a:focus-visible{outline:2px solid #fb923c;outline-offset:3px;border-radius:6px}
+footer a{display:inline-block;padding:4px 0}
 footer{padding:36px 0;color:#a1a1aa;font-size:15px;border-top:1px solid #1c1c20}
 </style>
 </head>
 <body>
-<div class="wrap"><header><a href="./"><img src="logo.png" width="40" height="40" style="border-radius:50%" alt=""><b>Clawser</b></a></header></div>
+<div class="wrap"><header><a class="brand" href="./"><img src="logo.png" width="40" height="40" style="border-radius:50%" alt=""><b>Clawser</b></a>
+<nav aria-label="Main"><a href="./#features">Features</a><a href="./#start">How to start</a><a href="./#faq">FAQ</a><a href="author.html" aria-current="page">About the maker</a></nav></header></div>
 
 <div class="hero"><div class="wrap me">
   <div class="photo"><img src="sukanta.jpg" width="220" height="220" alt="Sukanta Das"></div>
